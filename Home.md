@@ -1,8 +1,8 @@
 ## Modules
 
 * `arch`
-   * [[Sparc]]
-   * [[x86]]
+   * `[[Sparc]]`
+   * `[[x86]]`
 
 * `assemblert`
    * [[]]
