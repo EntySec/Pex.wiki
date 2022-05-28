@@ -20,6 +20,8 @@ Get register number from register name.
 registers['l1']
 ```
 
+Returns object of `int`.
+
 ## Methods
 
 ### `sethi(const, dest)`
@@ -33,6 +35,8 @@ Pack `sethi` sparc assembler instruction.
 sethi(0xff, 'l1')
 ```
 
+Returns object of `bytes`.
+
 ### `ori(src, const, dest)`
 
 Pack `ori` sparc assembler instruction.
@@ -45,6 +49,8 @@ Pack `ori` sparc assembler instruction.
 ori('l1', 'l2', 0xff)
 ```
 
+Returns object of `bytes`.
+
 ### `set(const, dest)`
 
 Pack sparc assembler instruction `sethi` or `ori` depending on `const` size.
@@ -56,6 +62,8 @@ Pack sparc assembler instruction `sethi` or `ori` depending on `const` size.
 set(0xff, 'l1')
 ```
 
+Returns object of `bytes`.
+
 ### `set_dword(const, dest)`
 
 Pack sparc assembler instruction `sethi` and `ori` with `const` as double word.
@@ -66,3 +74,5 @@ Pack sparc assembler instruction `sethi` and `ori` with `const` as double word.
 ```python
 set_dword(0xff, 'l1')
 ```
+
+Returns object of `bytes`.
