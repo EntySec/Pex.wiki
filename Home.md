@@ -1,8 +1,7 @@
 ## Modules
 
 <details>
-<summary>Module <pre>pex.arch</pre></summary>
-<br>
+<summary>Module arch</summary>
 
 * [[Sparc]]
 </details>
