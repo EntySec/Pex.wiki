@@ -1,7 +1,11 @@
+## Templates
+
+* [[Documentation template]]
+
 ## Modules
 
 <details>
-<summary>Module arch</summary>
+<summary>Module <code>pex.arch</code></summary>
 <br>
 Subclassess of <code>pex.arch</code> module.
 <ul>
