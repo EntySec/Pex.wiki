@@ -3,6 +3,6 @@
 <details>
 <summary>Module arch</summary>
 <br>
-Subclassess of `pex.arch` module.
-* [[Sparc]]
+Subclassess of <code>pex.arch</code> module.
++ [[Sparc]]
 </details>
