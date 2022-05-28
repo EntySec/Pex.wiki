@@ -2,7 +2,8 @@
 
 <details>
 <summary>Module arch</summary>
-<br>
 Subclassess of <code>pex.arch</code> module.
-+ [[Sparc]]
+<ul>
+<li> [[Sparc]]</li>
+</ul>
 </details>
