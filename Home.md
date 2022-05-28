@@ -1,7 +1,7 @@
 ## Modules
 
 * `arch`
-   * [[`Sparc()`]]
+   * [`Sparc()`](#Sparc)
    * [[x86]]
 
 * `assemblert`
