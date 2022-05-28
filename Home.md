@@ -1,30 +1,8 @@
 ## Modules
 
-* `arch`
-   * [`Sparc()`](#Sparc)
-   * [[x86]]
+<details>
+<summary>Module `pex.arch`</summary>
+<br>
 
-* `assemblert`
-   * [[]]
-* `craft`
-   * [[]]
-* `db`
-   * [[]]
-* `exe`
-   * [[]]
-* `fs`
-   * [[]]
-* `nop`
-   * [[]]
-* `post`
-   * [[]]
-* `proto`
-   * [[]]
-* `socket`
-   * [[]]
-* `ssl`
-   * [[]]
-* `string`
-   * [[]]
-* `type`
-   * [[]]
+[[Sparc]]
+</details>
